@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512"
+     height="512"
+     viewBox="0 0 512 512"
+     role="img"
+     aria-labelledby="title description">
+  <title id="title">家长反馈小助手</title>
+  <desc id="description">绿色背景上的白色反馈对话框、文字线条与金色铅笔</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#319D74"/>
+      <stop offset="100%" stop-color="#116442"/>
+    </linearGradient>
+
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0FAF5"/>
+    </linearGradient>
+
+    <linearGradient id="pencil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD885"/>
+      <stop offset="100%" stop-color="#F6B94F"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12"
+                    flood-color="#073B27" flood-opacity=".2"/>
+    </filter>
+  </defs>
+
+  <!-- 图标背景 -->
+  <rect width="512" height="512" rx="112" fill="url(#background)"/>
+
+  <!-- 柔和的装饰色块 -->
+  <circle cx="430" cy="74" r="136" fill="#FFFFFF" opacity=".055"/>
+  <circle cx="80" cy="447" r="148" fill="#FFFFFF" opacity=".045"/>
+
+  <!-- 反馈对话框 -->
+  <g filter="url(#shadow)">
+    <path d="M146 106
+             H351
+             Q402 106 402 157
+             V304
+             Q402 355 351 355
+             H247
+             L173 405
+             Q159 414 159 395
+             V355
+             H146
+             Q95 355 95 304
+             V157
+             Q95 106 146 106Z"
+          fill="url(#paper)"/>
+  </g>
+
+  <!-- 课堂记录文字 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M151 175H321"
+          stroke="#288A62" stroke-width="20"/>
+    <path d="M151 226H282"
+          stroke="#76B89B" stroke-width="18"/>
+    <path d="M151 276H235"
+          stroke="#A0D1BB" stroke-width="18"/>
+  </g>
+
+  <!-- 小型确认标记 -->
+  <circle cx="343" cy="167" r="32" fill="#E5F5EC"/>
+  <path d="M329 167L339 177L357 157"
+        fill="none"
+        stroke="#208459"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- 铅笔 -->
+  <g transform="translate(346 306) rotate(40)" filter="url(#shadow)">
+    <rect x="-29" y="-109" width="58" height="178"
+          rx="10" fill="url(#pencil)"/>
+
+    <path d="M-29 -91
+             Q-29 -109 -11 -109
+             H11
+             Q29 -109 29 -91
+             V-71H-29Z"
+          fill="#F58F87"/>
+
+    <rect x="-29" y="-74" width="58" height="14"
+          rx="3" fill="#E0E9E4"/>
+
+    <path d="M-13 -54V56" stroke="#FFE8AA"
+          stroke-width="7" stroke-linecap="round"/>
+
+    <path d="M-29 61L-8 109
+             Q0 123 8 109
+             L29 61Z"
+          fill="#FBE5BF"/>
+
+    <path d="M-11 102L-5 115
+             Q0 122 5 115
+             L11 102Z"
+          fill="#274A3B"/>
+  </g>
+</svg>
